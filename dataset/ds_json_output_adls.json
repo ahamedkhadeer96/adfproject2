@@ -1,0 +1,19 @@
+{
+	"name": "ds_json_output_adls",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_output_adls",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": "output"
+			}
+		},
+		"schema": {}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

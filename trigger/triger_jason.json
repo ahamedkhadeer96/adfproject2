@@ -1,0 +1,25 @@
+{
+	"name": "triger_jason",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "pipeline1",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Hour",
+				"interval": 1,
+				"startTime": "2026-12-02T07:36:00",
+				"endTime": "2026-12-03T02:04:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}
