@@ -10,7 +10,7 @@
 	"location": "southindia",
 	"identity": {
 		"type": "SystemAssigned",
-		"principalId": "5ca2bba4-92c7-4e92-8777-b5a18d996b06",
+		"principalId": "5f100f48-92d4-41d5-bebf-04500f0dd2c0",
 		"tenantId": "aacf7471-d69c-4e36-bd25-fb8d8d970c3b"
 	}
 }
